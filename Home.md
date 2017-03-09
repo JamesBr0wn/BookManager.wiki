@@ -1,1 +1,1 @@
-This is a simple console book manage application.
+这是一个简单的图书管理程序，由C++实现
